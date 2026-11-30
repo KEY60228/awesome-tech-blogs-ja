@@ -50,6 +50,7 @@
 | GMOメディア              | [GMOメディアテックブログ](https://zenn.dev/p/gmomedia/)                           | [RSS](https://zenn.dev/p/gmomedia/feed)                |
 | GO                   | [GO Tech Blog](https://techblog.goinc.jp/)                              | [RSS](https://techblog.goinc.jp/feed)                  |
 | Gunosy               | [Gunosy Tech Blog](https://tech.gunosy.io/)                             | [RSS](https://tech.gunosy.io/feed)                     |
+| Hacobu               | [Hacobuテックブログ](https://zenn.dev/p/hacobu/)                              | [RSS](https://zenn.dev/p/hacobu/feed)                  |
 | hacomono             | [hacomono TECH BLOG](https://techblog.hacomono.jp/)                     | [RSS](https://techblog.hacomono.jp/feed)               |
 | JX通信社                | [JX通信社エンジニアブログ](https://tech.jxpress.net/)                              | [RSS](https://tech.jxpress.net/feed)                   |
 | IIJ                  | [IIJ Engineers Blog](https://eng-blog.iij.ad.jp/)                       | [RSS](https://eng-blog.iij.ad.jp/feed)                 |
