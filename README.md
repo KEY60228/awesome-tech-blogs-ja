@@ -80,6 +80,7 @@
 | Visional             | [Visional Engineering Blog](https://engineering.visional.inc/blog/)     |                                                        |
 | ZOZO                 | [ZOZO TECH BLOG](https://techblog.zozo.com/)                            | [RSS](https://techblog.zozo.com/feed)                  |
 | ZOZO                 | [ZOZO](https://zenn.dev/p/zozotech/)                                    | [RSS](https://zenn.dev/p/zozotech/feed)                |
+| アイレット                | [iret.media](https://iret.media/)                                       |                                                        |
 | アスクル                 | [ASKUL Engineering BLOG](https://tech.askul.co.jp/)                     | [RSS](https://tech.askul.co.jp/feed)                   |
 | アソビュー                | [asoview! Tech Blog](https://tech.asoview.co.jp/)                       | [RSS](https://tech.asoview.co.jp/feed)                 |
 | アプリボット               | [アプリボット](https://zenn.dev/p/applibot_tech/)                             | [RSS](https://zenn.dev/p/applibot_tech/feed)           |
