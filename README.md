@@ -85,6 +85,7 @@
 | アプリボット               | [アプリボット](https://zenn.dev/p/applibot_tech/)                             | [RSS](https://zenn.dev/p/applibot_tech/feed)           |
 | アンドパッド               | [ANDPAD Tech Blog](https://tech.andpad.co.jp/)                          | [RSS](https://tech.andpad.co.jp/feed)                  |
 | 一休                   | [一休.com Developers Blog](https://user-first.ikyu.co.jp/)                | [RSS](https://user-first.ikyu.co.jp/feed)              |
+| エウレカ                 | [Pairs Engineering](https://medium.com/eureka-engineering/)               | [RSS](https://medium.com/feed/eureka-engineering)       |
 | エス・エム・エス             | [エス・エム・エス エンジニア テックブログ](https://tech.bm-sms.co.jp/)                     | [RSS](https://tech.bm-sms.co.jp/feed)                  |
 | エブリー                 | [every Tech Blog](https://tech.every.tv/)                               | [RSS](https://tech.every.tv/feed)                      |
 | エムスリー                | [エムスリーテックブログ](https://www.m3tech.blog/)                                 | [RSS](https://www.m3tech.blog/feed)                    |
