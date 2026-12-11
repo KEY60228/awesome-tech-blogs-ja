@@ -126,6 +126,7 @@
 | はてな                  | [Hatena Developer Blog](https://developer.hatenastaff.com/)             | [RSS](https://developer.hatenastaff.com/feed)          |
 | ピクシブ                 | [pixiv inside](https://inside.pixiv.blog/)                              | [RSS](https://inside.pixiv.blog/feed)                  |
 | ファインディ               | [Findy Tech Blog](https://tech.findy.co.jp/)                            | [RSS](https://tech.findy.co.jp/feed)                   |
+| フィードフォース             | [Feedforce Developer Blog](https://developer.feedforce.jp/)             | [RSS](https://developer.feedforce.jp/feed)             |
 | フューチャー               | [フューチャー技術ブログ](https://future-architect.github.io/)                      | [RSS](https://future-architect.github.io/atom.xml)     |
 | 弁護士ドットコム             | [弁護士ドットコム株式会社 Creators’ blog](https://creators.bengo4.com/)             | [RSS](https://creators.bengo4.com/feed)                |
 | マネーフォワード             | [Money Forward Developers Blog](https://moneyforward-dev.jp/)           | [RSS](https://moneyforward-dev.jp/feed)                |
