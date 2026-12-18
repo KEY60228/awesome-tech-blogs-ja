@@ -22,6 +22,7 @@
 | 企業                   | ブログ                                                                     | RSS                                                    |
 | -------------------- | ----------------------------------------------------------------------- | ------------------------------------------------------ |
 | 10X                  | [10X Product Blog](https://product.10x.co.jp/)                          | [RSS](https://product.10x.co.jp/feed)                  |
+| ABEJA                | [ABEJA Tech Blog](https://tech-blog.abeja.asia/)                        | [RSS](https://tech-blog.abeja.asia/feed)               |
 | AI Shift             | [AI Shift Tech Blog (旧)](https://www.ai-shift.co.jp/techblog/)          | [RSS](https://www.ai-shift.co.jp/techblog/feed)        |
 | AI Shift             | [AI Shift Tech Blog](https://zenn.dev/p/aishift/)                       | [RSS](https://zenn.dev/p/aishift/feed)                 |
 | atama plus           | [atama plus techblog](https://zenn.dev/p/atamaplus/)                    | [RSS](https://zenn.dev/p/atamaplus/feed)               |
