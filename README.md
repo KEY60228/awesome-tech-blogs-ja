@@ -65,6 +65,7 @@
 | LINEヤフー              | [LINEヤフー Tech Blog](https://techblog.lycorp.co.jp/ja/)                  | [RSS](https://techblog.lycorp.co.jp/ja/feed/index.xml) |
 | MIXI                 | [MIXI DEVELOPERS](https://mixi-developers.mixi.co.jp/)                  | [RSS](https://medium.com/feed/mixi-developers)         |
 | MIXI                 | [MIXI DEVELOPERS Tech Blog](https://zenn.dev/p/mixi/)                   | [RSS](https://zenn.dev/p/mixi/feed)                    |
+| MNTSQ                | [MNTSQ Techブログ](https://tech.mntsq.co.jp/)                             | [RSS](https://tech.mntsq.co.jp/feed)                   |
 | MonotaRO             | [MonotaRO Tech Blog](https://tech-blog.monotaro.com/)                   | [RSS](https://tech-blog.monotaro.com/feed)             |
 | NRIネットコム             | [NRIネットコムBlog](https://tech.nri-net.com/)                               | [RSS](https://tech.nri-net.com/feed)                   |
 | NTTドコモビジネス           | [NTT docomo Business Engineers' Blog](https://engineers.ntt.com/)       | [RSS](https://engineers.ntt.com/feed)                  |
