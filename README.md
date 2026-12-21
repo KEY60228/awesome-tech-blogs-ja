@@ -140,6 +140,7 @@
 | ファインディ               | [Findy Tech Blog](https://tech.findy.co.jp/)                            | [RSS](https://tech.findy.co.jp/feed)                   |
 | フォルシア                | [FORCIA Tech Blog](https://zenn.dev/p/forcia_tech/)                     | [RSS](https://zenn.dev/p/forcia_tech/feed)             |
 | フューチャー               | [フューチャー技術ブログ](https://future-architect.github.io/)                      | [RSS](https://future-architect.github.io/atom.xml)     |
+| プレイド                 | [PLAID Engineer Blog](https://tech.plaid.co.jp/)                        |                                                        |
 | 弁護士ドットコム             | [弁護士ドットコム株式会社 Creators’ blog](https://creators.bengo4.com/)             | [RSS](https://creators.bengo4.com/feed)                |
 | ヘンリー                 | [株式会社ヘンリー エンジニアブログ](https://dev.henry.jp/)                              | [RSS](https://dev.henry.jp/feed)                       |
 | マネーフォワード             | [Money Forward Developers Blog](https://moneyforward-dev.jp/)           | [RSS](https://moneyforward-dev.jp/feed)                |
