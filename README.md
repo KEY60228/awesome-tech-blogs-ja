@@ -25,6 +25,7 @@
 | ABEJA                | [ABEJA Tech Blog](https://tech-blog.abeja.asia/)                        | [RSS](https://tech-blog.abeja.asia/feed)               |
 | AI Shift             | [AI Shift Tech Blog (旧)](https://www.ai-shift.co.jp/techblog/)          | [RSS](https://www.ai-shift.co.jp/techblog/feed)        |
 | AI Shift             | [AI Shift Tech Blog](https://zenn.dev/p/aishift/)                       | [RSS](https://zenn.dev/p/aishift/feed)                 |
+| asken                | [asken テックブログ](https://tech.asken.inc/)                             | [RSS](https://tech.asken.inc/feed)                     |
 | atama plus           | [atama plus techblog](https://zenn.dev/p/atamaplus/)                    | [RSS](https://zenn.dev/p/atamaplus/feed)               |
 | BASE                 | [BASEプロダクトチームブログ](https://devblog.thebase.in/)                          | [RSS](https://devblog.thebase.in/feed)                 |
 | BuySell Technologies | [バイセル Tech Blog](https://tech.buysell-technologies.com/)                | [RSS](https://tech.buysell-technologies.com/feed)      |
