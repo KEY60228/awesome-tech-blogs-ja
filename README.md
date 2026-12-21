@@ -115,6 +115,7 @@
 | コネヒト                 | [コネヒト開発者ブログ](https://tech.connehito.com/)                               | [RSS](https://tech.connehito.com/feed)                 |
 | コロプラ                 | [COLOPL Tech Blog](https://blog.colopl.dev/)                            | [RSS](https://blog.colopl.dev/feed)                    |
 | サーバーワークス             | [サーバーワークスエンジニアブログ](https://blog.serverworks.co.jp/)                     | [RSS](https://blog.serverworks.co.jp/feed)             |
+| サイオステクノロジー           | [SIOS Tech Lab](https://tech-lab.sios.jp/)                              |                                                        |
 | サイバーエージェント           | [CyberAgent Developers Blog](https://developers.cyberagent.co.jp/blog/) | [RSS](https://developers.cyberagent.co.jp/blog/feed/)  |
 | サイバーエージェント           | [CyberAgent AI tech studio](https://cyberagent.ai/blog/)                |                                                        |
 | サイバーエージェント           | [CyberAgent Game Creators Blog](https://creator.game.cyberagent.co.jp/) |                                                        |
