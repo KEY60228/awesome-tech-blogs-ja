@@ -127,6 +127,7 @@
 | セーフィー                | [セーフィー テックブログ](https://zenn.dev/p/safie_inc/)                           | [RSS](https://zenn.dev/p/safie_inc/feed)               |
 | セガ                   | [SEGA TECH Blog](https://techblog.sega.jp/)                             | [RSS](https://techblog.sega.jp/feed)                   |
 | タイミー                 | [Timee Product Team Blog](https://tech.timee.co.jp/)                    | [RSS](https://tech.timee.co.jp/feed)                   |
+| テックタッチ               | [Techtouch Developers Blog](https://tech.techtouch.jp/)                 | [RSS](https://tech.techtouch.jp/feed)                  |
 | 出前館                  | [出前館 Tech Blog](https://techblog.demae-can.co.jp/)                      |                                                        |
 | ドワンゴ                 | [dwango on GitHub](https://dwango.github.io/)                           |                                                        |
 | ドワンゴ                 | [DWANGO Engineering Blog](https://engineering.kdx.co.jp/)               | [RSS](https://engineering.kdx.co.jp/feed)              |
