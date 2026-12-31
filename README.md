@@ -22,6 +22,7 @@
 | 企業                   | ブログ                                                                     | RSS                                                    |
 | -------------------- | ----------------------------------------------------------------------- | ------------------------------------------------------ |
 | 10X                  | [10X Product Blog](https://product.10x.co.jp/)                          | [RSS](https://product.10x.co.jp/feed)                  |
+| ABEJA                | [ABEJA Tech Blog](https://tech-blog.abeja.asia/)                        | [RSS](https://tech-blog.abeja.asia/feed)               |
 | AI Shift             | [AI Shift Tech Blog (旧)](https://www.ai-shift.co.jp/techblog/)          | [RSS](https://www.ai-shift.co.jp/techblog/feed)        |
 | AI Shift             | [AI Shift Tech Blog](https://zenn.dev/p/aishift/)                       | [RSS](https://zenn.dev/p/aishift/feed)                 |
 | atama plus           | [atama plus techblog](https://zenn.dev/p/atamaplus/)                    | [RSS](https://zenn.dev/p/atamaplus/feed)               |
@@ -54,6 +55,7 @@
 | hacomono             | [hacomono TECH BLOG](https://techblog.hacomono.jp/)                     | [RSS](https://techblog.hacomono.jp/feed)               |
 | JX通信社                | [JX通信社エンジニアブログ](https://tech.jxpress.net/)                              | [RSS](https://tech.jxpress.net/feed)                   |
 | IIJ                  | [IIJ Engineers Blog](https://eng-blog.iij.ad.jp/)                       | [RSS](https://eng-blog.iij.ad.jp/feed)                 |
+| kickflow             | [kickflow Tech Blog](https://tech.kickflow.co.jp/)                      | [RSS](https://tech.kickflow.co.jp/feed)                |
 | KINTOテクノロジーズ         | [KINTO Tech Blog](https://blog.kinto-technologies.com/)                 |                                                        |
 | kubell               | [kubell Creator's Note](https://creators-note.chatwork.com/)            | [RSS](https://creators-note.chatwork.com/feed)         |
 | LayerX               | [LayerX エンジニアブログ](https://tech.layerx.co.jp/)                           | [RSS](https://tech.layerx.co.jp/feed)                  |
@@ -84,11 +86,13 @@
 | Visional             | [Visional Engineering Blog](https://engineering.visional.inc/blog/)     |                                                        |
 | ZOZO                 | [ZOZO TECH BLOG](https://techblog.zozo.com/)                            | [RSS](https://techblog.zozo.com/feed)                  |
 | ZOZO                 | [ZOZO](https://zenn.dev/p/zozotech/)                                    | [RSS](https://zenn.dev/p/zozotech/feed)                |
+| アイレット                | [iret.media](https://iret.media/)                                       |                                                        |
 | アスクル                 | [ASKUL Engineering BLOG](https://tech.askul.co.jp/)                     | [RSS](https://tech.askul.co.jp/feed)                   |
 | アソビュー                | [asoview! Tech Blog](https://tech.asoview.co.jp/)                       | [RSS](https://tech.asoview.co.jp/feed)                 |
 | アプリボット               | [アプリボット](https://zenn.dev/p/applibot_tech/)                             | [RSS](https://zenn.dev/p/applibot_tech/feed)           |
 | アンドパッド               | [ANDPAD Tech Blog](https://tech.andpad.co.jp/)                          | [RSS](https://tech.andpad.co.jp/feed)                  |
 | 一休                   | [一休.com Developers Blog](https://user-first.ikyu.co.jp/)                | [RSS](https://user-first.ikyu.co.jp/feed)              |
+| ウェルスナビ               | [WealthNavi Engineering Blog](https://zenn.dev/p/wn_engineering/)       | [RSS](https://zenn.dev/p/wn_engineering/feed)          |
 | エス・エム・エス             | [エス・エム・エス エンジニア テックブログ](https://tech.bm-sms.co.jp/)                     | [RSS](https://tech.bm-sms.co.jp/feed)                  |
 | エブリー                 | [every Tech Blog](https://tech.every.tv/)                               | [RSS](https://tech.every.tv/feed)                      |
 | エムスリー                | [エムスリーテックブログ](https://www.m3tech.blog/)                                 | [RSS](https://www.m3tech.blog/feed)                    |
@@ -109,6 +113,7 @@
 | グリー                  | [GREE Engineering](https://labs.gree.jp/blog/)                          | [RSS](https://labs.gree.jp/blog/feed/)                 |
 | コドモン                 | [コドモン Product Team Blog](https://tech.codmon.com/)                      | [RSS](https://tech.codmon.com/feed)                    |
 | コネヒト                 | [コネヒト開発者ブログ](https://tech.connehito.com/)                               | [RSS](https://tech.connehito.com/feed)                 |
+| コロプラ                 | [COLOPL Tech Blog](https://blog.colopl.dev/)                            | [RSS](https://blog.colopl.dev/feed)                    |
 | サーバーワークス             | [サーバーワークスエンジニアブログ](https://blog.serverworks.co.jp/)                     | [RSS](https://blog.serverworks.co.jp/feed)             |
 | サイバーエージェント           | [CyberAgent Developers Blog](https://developers.cyberagent.co.jp/blog/) | [RSS](https://developers.cyberagent.co.jp/blog/feed/)  |
 | サイバーエージェント           | [CyberAgent AI tech studio](https://cyberagent.ai/blog/)                |                                                        |
@@ -146,7 +151,7 @@
 | モバイルファクトリー           | [Mobile Factory Tech Blog](https://tech.mobilefactory.jp/)              | [RSS](https://tech.mobilefactory.jp/feed)              |
 | ヤプリ                  | [Yappli Tech Blog](https://tech.yappli.io/)                             | [RSS](https://tech.yappli.io/feed)                     |
 | ユーザベース               | [Uzabase for Engineers](https://tech.uzabase.com/)                      | [RSS](https://tech.uzabase.com/feed)                   |
-| ユニファ                 | [ユニファ開発者ブログ](https://tech.unifa-e.com/)                                | [RSS](https://tech.unifa-e.com/feed)                   |
+| ユニファ                 | [ユニファ開発者ブログ](https://tech.unifa-e.com/)                                 | [RSS](https://tech.unifa-e.com/feed)                   |
 | ラクーンホールディングス         | [Raccoon Tech Blog](https://techblog.raccoon.ne.jp/)                    |                                                        |
 | ラクス                  | [RAKUS Developers Blog](https://tech-blog.rakus.co.jp/)                 | [RSS](https://tech-blog.rakus.co.jp/feed)              |
 | ラクスル                 | [RAKSUL TechBlog](https://techblog.raksul.com/)                         | [RSS](https://techblog.raksul.com/feed)                |
