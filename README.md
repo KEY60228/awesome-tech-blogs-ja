@@ -71,6 +71,7 @@
 | PayPay               | [PayPay Product Blog](https://blog.paypay.ne.jp/)                       |                                                        |
 | PR TIMES             | [PR TIMES 開発者ブログ](https://developers.prtimes.com/)                      |                                                        |
 | QualiArts            | [QualiArts engineer blog](https://technote.qualiarts.jp/)               |                                                        |
+| READYFOR             | [READYFORテックブログ](https://zenn.dev/p/readyfor_blog/)                     | [RSS](https://zenn.dev/p/readyfor_blog/feed)           |
 | Retty                | [Retty Tech Blog](https://engineer.retty.me/)                           | [RSS](https://engineer.retty.me/feed)                  |
 | ROUTE06              | [ROUTE06 Tech Blog](https://tech.route06.co.jp/)                        | [RSS](https://tech.route06.co.jp/feed)                 |
 | Sansan               | [Sansan Tech Blog](https://buildersbox.corp-sansan.com/)                | [RSS](https://buildersbox.corp-sansan.com/feed)        |
