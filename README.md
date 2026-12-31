@@ -38,6 +38,8 @@
 | DMM                  | [DMM Developers Blog](https://developersblog.dmm.com/)                  | [RSS](https://developersblog.dmm.com/feed)             |
 | enechain             | [enechain Tech Blog](https://techblog.enechain.com/)                    | [RSS](https://techblog.enechain.com/feed)              |
 | ENECHANGE            | [ENECHANGE Developer Blog](https://tech.enechange.co.jp/)               | [RSS](https://tech.enechange.co.jp/feed)               |
+| estie                | [estie inside blog](https://www.estie.jp/blog/)                         | [RSS](https://www.estie.jp/blog/feed)                  |
+| estie                | [estie テックブログ](https://zenn.dev/p/estie/)                               | [RSS](https://zenn.dev/p/estie/feed)                   |
 | freee                | [freee Developers Hub](https://developers.freee.co.jp/)                 | [RSS](https://developers.freee.co.jp/feed)             |
 | G-gen                | [G-gen Tech Blog](https://blog.g-gen.co.jp/)                            | [RSS](https://blog.g-gen.co.jp/feed)                   |
 | Gaudiy               | [Gaudiy Tech Blog](https://techblog.gaudiy.com/)                        | [RSS](https://techblog.gaudiy.com/feed)                |
