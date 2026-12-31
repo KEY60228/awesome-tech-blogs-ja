@@ -111,7 +111,7 @@
 | クラスメソッド              | [DevelopersIO](https://dev.classmethod.jp/)                             | [RSS](https://dev.classmethod.jp/feed/)                |
 | クラスメソッド              | [Zenn Tech Blog](https://zenn.dev/p/team_zenn/)                         | [RSS](https://zenn.dev/p/team_zenn/feed)               |
 | グリー                  | [GREE Engineering](https://labs.gree.jp/blog/)                          | [RSS](https://labs.gree.jp/blog/feed/)                 |
-| ココナラ                 | [株式会社ココナラ](https://zenn.dev/p/coconala/)                                | [RSS](https://zenn.dev/p/coconala/feed)                |
+| ココナラ                 | [株式会社ココナラ](https://zenn.dev/coconala/)                                  | [RSS](https://zenn.dev/coconala/feed)                  |
 | コドモン                 | [コドモン Product Team Blog](https://tech.codmon.com/)                      | [RSS](https://tech.codmon.com/feed)                    |
 | コネヒト                 | [コネヒト開発者ブログ](https://tech.connehito.com/)                               | [RSS](https://tech.connehito.com/feed)                 |
 | コロプラ                 | [COLOPL Tech Blog](https://blog.colopl.dev/)                            | [RSS](https://blog.colopl.dev/feed)                    |
