@@ -144,7 +144,7 @@
 | ヘンリー                 | [株式会社ヘンリー エンジニアブログ](https://dev.henry.jp/)                              | [RSS](https://dev.henry.jp/feed)                       |
 | マネーフォワード             | [Money Forward Developers Blog](https://moneyforward-dev.jp/)           | [RSS](https://moneyforward-dev.jp/feed)                |
 | マネーフォワード             | [Money Forward Developers](https://zenn.dev/p/moneyforward/)            | [RSS](https://zenn.dev/p/moneyforward/feed)            |
-| ミツモア                 | [ミツモア Tech blog](https://engineering.meetsmore.com/)                | [RSS](https://engineering.meetsmore.com/feed)          |
+| ミツモア                 | [ミツモア Tech blog](https://engineering.meetsmore.com/)                    | [RSS](https://engineering.meetsmore.com/feed)          |
 | ミラティブ                | [Mirrativ Tech Blog](https://tech.mirrativ.stream/)                     | [RSS](https://tech.mirrativ.stream/feed)               |
 | メドピア                 | [メドピア開発者ブログ](https://tech.medpeer.co.jp/)                               | [RSS](https://tech.medpeer.co.jp/feed)                 |
 | メドレー                 | [MEDLEY Developer Portal](https://developer.medley.jp/)                 |                                                        |
