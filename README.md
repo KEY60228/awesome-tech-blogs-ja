@@ -124,6 +124,7 @@
 | サイボウズ                | [サイボウズ データチーム](https://zenn.dev/p/cybozu_data/)                         | [RSS](https://zenn.dev/p/cybozu_data/feed)             |
 | サイボウズ                | [サイボウズ フロントエンド](https://zenn.dev/p/cybozu_frontend/)                    | [RSS](https://zenn.dev/p/cybozu_frontend/feed)         |
 | スタメン                 | [stmn tech blog](https://tech.stmn.co.jp/)                              | [RSS](https://tech.stmn.co.jp/feed)                    |
+| スパイダープラス             | [スパイダープラス Tech Blog](https://techblog.spiderplus.co.jp/)                | [RSS](https://techblog.spiderplus.co.jp/feed)          |
 | セーフィー                | [セーフィー テックブログ](https://zenn.dev/p/safie_inc/)                           | [RSS](https://zenn.dev/p/safie_inc/feed)               |
 | セガ                   | [SEGA TECH Blog](https://techblog.sega.jp/)                             | [RSS](https://techblog.sega.jp/feed)                   |
 | タイミー                 | [Timee Product Team Blog](https://tech.timee.co.jp/)                    | [RSS](https://tech.timee.co.jp/feed)                   |
