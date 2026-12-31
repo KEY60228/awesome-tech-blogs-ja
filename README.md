@@ -22,6 +22,7 @@
 | 企業                   | ブログ                                                                     | RSS                                                    |
 | -------------------- | ----------------------------------------------------------------------- | ------------------------------------------------------ |
 | 10X                  | [10X Product Blog](https://product.10x.co.jp/)                          | [RSS](https://product.10x.co.jp/feed)                  |
+| ABEJA                | [ABEJA Tech Blog](https://tech-blog.abeja.asia/)                        | [RSS](https://tech-blog.abeja.asia/feed)               |
 | AI Shift             | [AI Shift Tech Blog (旧)](https://www.ai-shift.co.jp/techblog/)          | [RSS](https://www.ai-shift.co.jp/techblog/feed)        |
 | AI Shift             | [AI Shift Tech Blog](https://zenn.dev/p/aishift/)                       | [RSS](https://zenn.dev/p/aishift/feed)                 |
 | atama plus           | [atama plus techblog](https://zenn.dev/p/atamaplus/)                    | [RSS](https://zenn.dev/p/atamaplus/feed)               |
@@ -36,8 +37,8 @@
 | DeNA                 | [DeNA Testing Blog](https://swet.dena.com/)                             | [RSS](https://swet.dena.com/feed)                      |
 | DMM                  | [DMM Developers Blog](https://developersblog.dmm.com/)                  | [RSS](https://developersblog.dmm.com/feed)             |
 | enechain             | [enechain Tech Blog](https://techblog.enechain.com/)                    | [RSS](https://techblog.enechain.com/feed)              |
-| estie                | [estie inside blog](https://www.estie.jp/blog/)                         | [RSS](https://www.estie.jp/blog/feed)                  |
 | ENECHANGE            | [ENECHANGE Developer Blog](https://tech.enechange.co.jp/)               | [RSS](https://tech.enechange.co.jp/feed)               |
+| estie                | [estie inside blog](https://www.estie.jp/blog/)                         | [RSS](https://www.estie.jp/blog/feed)                  |
 | freee                | [freee Developers Hub](https://developers.freee.co.jp/)                 | [RSS](https://developers.freee.co.jp/feed)             |
 | G-gen                | [G-gen Tech Blog](https://blog.g-gen.co.jp/)                            | [RSS](https://blog.g-gen.co.jp/feed)                   |
 | Gaudiy               | [Gaudiy Tech Blog](https://techblog.gaudiy.com/)                        | [RSS](https://techblog.gaudiy.com/feed)                |
@@ -51,12 +52,16 @@
 | GMOメディア              | [GMOメディアテックブログ](https://zenn.dev/p/gmomedia/)                           | [RSS](https://zenn.dev/p/gmomedia/feed)                |
 | GO                   | [GO Tech Blog](https://techblog.goinc.jp/)                              | [RSS](https://techblog.goinc.jp/feed)                  |
 | Gunosy               | [Gunosy Tech Blog](https://tech.gunosy.io/)                             | [RSS](https://tech.gunosy.io/feed)                     |
+| Hacobu               | [Hacobuテックブログ](https://zenn.dev/p/hacobu/)                              | [RSS](https://zenn.dev/p/hacobu/feed)                  |
 | hacomono             | [hacomono TECH BLOG](https://techblog.hacomono.jp/)                     | [RSS](https://techblog.hacomono.jp/feed)               |
+| JX通信社                | [JX通信社エンジニアブログ](https://tech.jxpress.net/)                              | [RSS](https://tech.jxpress.net/feed)                   |
 | IIJ                  | [IIJ Engineers Blog](https://eng-blog.iij.ad.jp/)                       | [RSS](https://eng-blog.iij.ad.jp/feed)                 |
+| kickflow             | [kickflow Tech Blog](https://tech.kickflow.co.jp/)                      | [RSS](https://tech.kickflow.co.jp/feed)                |
 | KINTOテクノロジーズ         | [KINTO Tech Blog](https://blog.kinto-technologies.com/)                 |                                                        |
 | kubell               | [kubell Creator's Note](https://creators-note.chatwork.com/)            | [RSS](https://creators-note.chatwork.com/feed)         |
 | LayerX               | [LayerX エンジニアブログ](https://tech.layerx.co.jp/)                           | [RSS](https://tech.layerx.co.jp/feed)                  |
 | LayerX               | [LayerX](https://zenn.dev/p/layerx/)                                    | [RSS](https://zenn.dev/p/layerx/feed)                  |
+| LegalOn Technologies | [LegalOn Technologies Engineering Blog](https://tech.legalforce.co.jp/) | [RSS](https://tech.legalforce.co.jp/feed)              |
 | LIFULL               | [LIFULL Creators Blog](https://www.lifull.blog/)                        | [RSS](https://www.lifull.blog/feed)                    |
 | LINEヤフー              | [LINEヤフー Tech Blog](https://techblog.lycorp.co.jp/ja/)                  | [RSS](https://techblog.lycorp.co.jp/ja/feed/index.xml) |
 | MIXI                 | [MIXI DEVELOPERS](https://mixi-developers.mixi.co.jp/)                  | [RSS](https://medium.com/feed/mixi-developers)         |
@@ -65,7 +70,9 @@
 | NRIネットコム             | [NRIネットコムBlog](https://tech.nri-net.com/)                               | [RSS](https://tech.nri-net.com/feed)                   |
 | NTTドコモビジネス           | [NTT docomo Business Engineers' Blog](https://engineers.ntt.com/)       | [RSS](https://engineers.ntt.com/feed)                  |
 | PayPay               | [PayPay Product Blog](https://blog.paypay.ne.jp/)                       |                                                        |
+| PR TIMES             | [PR TIMES 開発者ブログ](https://developers.prtimes.com/)                      |                                                        |
 | QualiArts            | [QualiArts engineer blog](https://technote.qualiarts.jp/)               |                                                        |
+| Retty                | [Retty Tech Blog](https://engineer.retty.me/)                           | [RSS](https://engineer.retty.me/feed)                  |
 | ROUTE06              | [ROUTE06 Tech Blog](https://tech.route06.co.jp/)                        | [RSS](https://tech.route06.co.jp/feed)                 |
 | Sansan               | [Sansan Tech Blog](https://buildersbox.corp-sansan.com/)                | [RSS](https://buildersbox.corp-sansan.com/feed)        |
 | SmartBank            | [inSmartBank](https://blog.smartbank.co.jp/)                            | [RSS](https://blog.smartbank.co.jp/feed)               |
@@ -73,16 +80,21 @@
 | Speee                | [Speee DEVELOPER BLOG](https://tech.speee.jp/)                          | [RSS](https://tech.speee.jp/feed)                      |
 | STORES               | [STORES Product Blog](https://product.st.inc/)                          | [RSS](https://product.st.inc/feed)                     |
 | Sumzap               | [Sumzap Engineering Blog](https://tech.sumzap.co.jp/)                   | [RSS](https://tech.sumzap.co.jp/feed)                  |
+| TOKIUM               | [TOKIUMプロダクトチーム テックブログ](https://zenn.dev/p/tokium_dev/)                 | [RSS](https://zenn.dev/p/tokium_dev/feed)              |
 | TVer                 | [TVer Tech Blog](https://techblog.tver.co.jp/)                          | [RSS](https://techblog.tver.co.jp/feed)                |
 | Ubie                 | [Ubie テックブログ](https://zenn.dev/p/ubie_dev/)                             | [RSS](https://zenn.dev/p/ubie_dev/feed)                |
+| UPSIDER              | [UPSIDER Techblog](https://tech.up-sider.com/)                          | [RSS](https://tech.up-sider.com/feed)                  |
 | Visional             | [Visional Engineering Blog](https://engineering.visional.inc/blog/)     |                                                        |
 | ZOZO                 | [ZOZO TECH BLOG](https://techblog.zozo.com/)                            | [RSS](https://techblog.zozo.com/feed)                  |
 | ZOZO                 | [ZOZO](https://zenn.dev/p/zozotech/)                                    | [RSS](https://zenn.dev/p/zozotech/feed)                |
+| アイレット                | [iret.media](https://iret.media/)                                       |                                                        |
 | アスクル                 | [ASKUL Engineering BLOG](https://tech.askul.co.jp/)                     | [RSS](https://tech.askul.co.jp/feed)                   |
 | アソビュー                | [asoview! Tech Blog](https://tech.asoview.co.jp/)                       | [RSS](https://tech.asoview.co.jp/feed)                 |
 | アプリボット               | [アプリボット](https://zenn.dev/p/applibot_tech/)                             | [RSS](https://zenn.dev/p/applibot_tech/feed)           |
 | アンドパッド               | [ANDPAD Tech Blog](https://tech.andpad.co.jp/)                          | [RSS](https://tech.andpad.co.jp/feed)                  |
 | 一休                   | [一休.com Developers Blog](https://user-first.ikyu.co.jp/)                | [RSS](https://user-first.ikyu.co.jp/feed)              |
+| ウェルスナビ               | [WealthNavi Engineering Blog](https://zenn.dev/p/wn_engineering/)       | [RSS](https://zenn.dev/p/wn_engineering/feed)          |
+| エス・エム・エス             | [エス・エム・エス エンジニア テックブログ](https://tech.bm-sms.co.jp/)                     | [RSS](https://tech.bm-sms.co.jp/feed)                  |
 | エブリー                 | [every Tech Blog](https://tech.every.tv/)                               | [RSS](https://tech.every.tv/feed)                      |
 | エムスリー                | [エムスリーテックブログ](https://www.m3tech.blog/)                                 | [RSS](https://www.m3tech.blog/feed)                    |
 | エムスリーキャリア            | [M3Career Techblog](https://m3career-eng.hatenablog.com/)               | [RSS](https://m3career-eng.hatenablog.com/feed)        |
@@ -93,13 +105,16 @@
 | カミナシ                 | [カミナシ エンジニアブログ](https://kaminashi-developer.hatenablog.jp/)             | [RSS](https://kaminashi-developer.hatenablog.jp/feed)  |
 | カヤック                 | [KAYAC Engineers' Blog](https://techblog.kayac.com/)                    | [RSS](https://techblog.kayac.com/feed)                 |
 | カンム                  | [カンム テックブログ](https://tech.kanmu.co.jp/)                                 | [RSS](https://tech.kanmu.co.jp/feed)                   |
+| ギフティ                 | [giftee Tech Blog](https://tech.giftee.co.jp/)                          | [RSS](https://tech.giftee.co.jp/feed)                  |
 | クックパッド               | [クックパッド開発者ブログ](https://techlife.cookpad.com/)                           | [RSS](https://techlife.cookpad.com/feed)               |
 | クラウドワークス             | [クラウドワークス エンジニアブログ](https://engineer.crowdworks.jp/)                    | [RSS](https://engineer.crowdworks.jp/feed)             |
 | クラシル                 | [Kurashiru Tech Blog](https://tech.dely.jp/)                            | [RSS](https://tech.dely.jp/feed)                       |
 | クラスメソッド              | [DevelopersIO](https://dev.classmethod.jp/)                             | [RSS](https://dev.classmethod.jp/feed/)                |
 | クラスメソッド              | [Zenn Tech Blog](https://zenn.dev/p/team_zenn/)                         | [RSS](https://zenn.dev/p/team_zenn/feed)               |
 | グリー                  | [GREE Engineering](https://labs.gree.jp/blog/)                          | [RSS](https://labs.gree.jp/blog/feed/)                 |
+| コドモン                 | [コドモン Product Team Blog](https://tech.codmon.com/)                      | [RSS](https://tech.codmon.com/feed)                    |
 | コネヒト                 | [コネヒト開発者ブログ](https://tech.connehito.com/)                               | [RSS](https://tech.connehito.com/feed)                 |
+| コロプラ                 | [COLOPL Tech Blog](https://blog.colopl.dev/)                            | [RSS](https://blog.colopl.dev/feed)                    |
 | サーバーワークス             | [サーバーワークスエンジニアブログ](https://blog.serverworks.co.jp/)                     | [RSS](https://blog.serverworks.co.jp/feed)             |
 | サイバーエージェント           | [CyberAgent Developers Blog](https://developers.cyberagent.co.jp/blog/) | [RSS](https://developers.cyberagent.co.jp/blog/feed/)  |
 | サイバーエージェント           | [CyberAgent AI tech studio](https://cyberagent.ai/blog/)                |                                                        |
@@ -120,11 +135,14 @@
 | ナレッジワーク              | [株式会社ナレッジワーク](https://zenn.dev/p/knowledgework/)                        | [RSS](https://zenn.dev/p/knowledgework/feed)           |
 | ニフティ                 | [NIFTY engineering](https://engineering.nifty.co.jp/)                   |                                                        |
 | 日本経済新聞社              | [HACK The Nikkei](https://hack.nikkei.com/blog/)                        |                                                        |
+| ヌーラボ                 | [ヌーラボ TechBlog](https://nulab.com/ja/blog/categories/techblog/)         |                                                        |
 | はてな                  | [Hatena Developer Blog](https://developer.hatenastaff.com/)             | [RSS](https://developer.hatenastaff.com/feed)          |
 | ピクシブ                 | [pixiv inside](https://inside.pixiv.blog/)                              | [RSS](https://inside.pixiv.blog/feed)                  |
 | ファインディ               | [Findy Tech Blog](https://tech.findy.co.jp/)                            | [RSS](https://tech.findy.co.jp/feed)                   |
+| フォルシア                | [FORCIA Tech Blog](https://zenn.dev/p/forcia_tech/)                     | [RSS](https://zenn.dev/p/forcia_tech/feed)             |
 | フューチャー               | [フューチャー技術ブログ](https://future-architect.github.io/)                      | [RSS](https://future-architect.github.io/atom.xml)     |
 | 弁護士ドットコム             | [弁護士ドットコム株式会社 Creators’ blog](https://creators.bengo4.com/)             | [RSS](https://creators.bengo4.com/feed)                |
+| ヘンリー                 | [株式会社ヘンリー エンジニアブログ](https://dev.henry.jp/)                              | [RSS](https://dev.henry.jp/feed)                       |
 | マネーフォワード             | [Money Forward Developers Blog](https://moneyforward-dev.jp/)           | [RSS](https://moneyforward-dev.jp/feed)                |
 | マネーフォワード             | [Money Forward Developers](https://zenn.dev/p/moneyforward/)            | [RSS](https://zenn.dev/p/moneyforward/feed)            |
 | ミラティブ                | [Mirrativ Tech Blog](https://tech.mirrativ.stream/)                     | [RSS](https://tech.mirrativ.stream/feed)               |
