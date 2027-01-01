@@ -85,6 +85,7 @@
 | Ubie                 | [Ubie テックブログ](https://zenn.dev/p/ubie_dev/)                             | [RSS](https://zenn.dev/p/ubie_dev/feed)                |
 | UPSIDER              | [UPSIDER Techblog](https://tech.up-sider.com/)                          | [RSS](https://tech.up-sider.com/feed)                  |
 | Visional             | [Visional Engineering Blog](https://engineering.visional.inc/blog/)     |                                                        |
+| Wantedly             | [Wantedly Tech](https://www.wantedly.com/stories/s/wantedly_engineers/) |                                                        |
 | ZOZO                 | [ZOZO TECH BLOG](https://techblog.zozo.com/)                            | [RSS](https://techblog.zozo.com/feed)                  |
 | ZOZO                 | [ZOZO](https://zenn.dev/p/zozotech/)                                    | [RSS](https://zenn.dev/p/zozotech/feed)                |
 | アイレット                | [iret.media](https://iret.media/)                                       |                                                        |
