@@ -69,6 +69,7 @@
 | NRIネットコム             | [NRIネットコムBlog](https://tech.nri-net.com/)                               | [RSS](https://tech.nri-net.com/feed)                   |
 | NTTドコモビジネス           | [NTT docomo Business Engineers' Blog](https://engineers.ntt.com/)       | [RSS](https://engineers.ntt.com/feed)                  |
 | PayPay               | [PayPay Product Blog](https://blog.paypay.ne.jp/)                       |                                                        |
+| Preferred Networks   | [Preferred Networks Tech Blog](https://www.preferred.jp/ja/blog/tech/)  |                                                        |
 | PR TIMES             | [PR TIMES 開発者ブログ](https://developers.prtimes.com/)                      |                                                        |
 | QualiArts            | [QualiArts engineer blog](https://technote.qualiarts.jp/)               |                                                        |
 | Retty                | [Retty Tech Blog](https://engineer.retty.me/)                           | [RSS](https://engineer.retty.me/feed)                  |
